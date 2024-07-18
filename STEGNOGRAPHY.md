@@ -7,6 +7,7 @@ Steganography is the technique of hiding data within an ordinary, nonsecret file
 * Find the file path and image path
 * Enter the command :copy /b stegno.jpeg+stegno.txt output.jpeg
 ![image](https://github.com/user-attachments/assets/005b5257-a946-4a4e-9e97-9976aae90189)
+* Open a output image in notepad
 ![Screenshot (3)](https://github.com/user-attachments/assets/384a56a3-e724-43d7-9e0b-b6b60861d392)
 ![Screenshot (4)](https://github.com/user-attachments/assets/82249a24-8b45-49a1-ad1c-9b611cefa260)
 
