@@ -14,7 +14,8 @@
 ![image](https://github.com/user-attachments/assets/bbb2fed4-c421-4529-bbb6-41f00b387255)
         * Now copy the encrypted data and paste it in the box "enter the data to be decrypted"
         * Also copy, paste the secret key and click on the decrypt. You can see the original plain text.
-![image](https://github.com/user-attachments/assets/e2492ac2-49c5-4df2-98b9-f0431011b138)
        * Now set the output text format to Base64 and decrypt the data. Copy the decrypted text and move to Base64 decoder website to get the plain 
          text without using secret key.
+![image](https://github.com/user-attachments/assets/aa03e22c-d25e-487a-81bf-05d773bebbd3)
+         
 
