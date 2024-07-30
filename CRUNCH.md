@@ -1,6 +1,7 @@
+### DAY 9
 # # ## CRUNCH
-## WHAT IS CRUNCH
-crunch -Crunch is a wordlist generator where you can specify a standard character set or any set of characters to be used in generating the wordlists. The wordlists are created through combination and permutation of a set of characters. You can determine the amount of characters and list size.
+ **WHAT IS CRUNCH**
+    Crunch is a wordlist generator where you can specify a standard character set or any set of characters to be used in generating the wordlists. The wordlists are created through combination and permutation of a set of characters. You can determine the amount of characters and list size.
 
 
 ### PROCEDURE :
